@@ -1,0 +1,44 @@
+:root {
+  --ink: #1b1b1b;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: aquamarine;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+
+.currentAdvice {
+    min-height: 1.5em;
+    font-size: 32px;
+    font-weight: 800;
+    color: black;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+button {
+  padding: 12px 24px;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  background-color: tomato;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
