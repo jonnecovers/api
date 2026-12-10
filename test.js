@@ -1,8 +1,6 @@
 const newButton = document.querySelector(".newButton");
 let currentAdvice = "";
 
-
-
 const adviceUrl = "	https://api.adviceslip.com/advice";
 
 function setAdviceElement() {
@@ -22,8 +20,33 @@ async function getAdvice() {
     
 }
 
-
 newButton.addEventListener("click", getAdvice);
+
+
+
+
+const contestButton = document.querySelector(".contestButton");
+let currentContest = "";
+
+const contestUrl = "https://tourneyradar-api.vercel.app/v1/tournaments";
+
+function setContestElement () {
+    const contestElem = document.querySelector(".currentContest");
+    contestElem.textContent = currentContest;
+}
+
+async function getContest() {
+    const response = await fetch(contestUrl);
+
+    const contest = await response.json();
+    currentContest = contest.data[30].city;
+
+    setContestElement();
+
+    console.log(currentContest);
+}
+
+contestButton.addEventListener("click", getContest);
 
 
 

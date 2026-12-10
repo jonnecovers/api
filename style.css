@@ -1,6 +1,22 @@
 :root {
   --ink: #1b1b1b;
   --white: #ffffff;
+
+  --space-xs: 10px;
+  --space-s: 20px;
+  --space-m: 50px;
+  --space-l: 70px;
+  --space-xl: 100px
+
+  --size-xs: 12px;
+  --size-s: 16px;
+  --size-m: 32px;
+  --size-l: 46px;
+  --size-xl: 64px;
+
+  --weight-s: 200;
+  --weight-m: 400;
+  --weight-l: 800;
 }
 
 * {
@@ -14,31 +30,44 @@ body {
     margin: 0;
     background-color: aquamarine;
     color: black;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: monospace;
     text-align: center;
+}
+
+h1 {
+    font-size: var(--size-m);
+    font-weight: var(--weight-l);
+    color: var(--ink);
 }
 
 
 .currentAdvice {
-    min-height: 1.5em;
-    font-size: 32px;
-    font-weight: 800;
+    font-size: var(--size-m);
+    font-weight: var(--weight-s);
     color: black;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.currentContest {
+    font-size: var(--size-m);
+    font-weight: var(--weight-s);
+    color: black;
+    font-family:'Times New Roman', Times, serif;
 }
 
 .buttons {
   display: flex;
   justify-content: center;
-  gap: 16px;
+  gap: var(--space-s);
 }
 
 button {
-  padding: 12px 24px;
+  padding: var(--space-s) var(--space-m);
   border: 3px solid var(--ink);
-  border-radius: 999px;
+  border-radius: 10px;
   background-color: tomato;
   color: var(--ink);
-  font: inherit;
-  font-weight: 700;
+  font-size: var(--size-l);
+  font-weight: var(--weight-l);
   cursor: pointer;
 }
