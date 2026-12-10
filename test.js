@@ -51,6 +51,16 @@ contestButton.addEventListener("click", getContest);
 
 
 
+const oracleUrl = "https://yesnooracle.app/api/oracle";
+
+async function getAnswer() {
+    const response = await fetch(oracleUrl);
+
+    const answer = await response.json();
+    currentAnswer = answer.answer;
+    console.log(currentAnswer);
+}
 
 
+    getAnswer();
 
