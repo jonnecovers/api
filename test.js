@@ -64,3 +64,20 @@ async function getAnswer() {
 
     getAnswer();
 
+
+
+const factUrl = "https://uselessfacts.jsph.pl/api/v2/facts/random";
+
+async function getFact() {
+    const response = await fetch(factUrl);
+
+    const fact = await response.json();
+    currentFact = fact.text;
+    console.log(currentFact);
+}
+
+
+    getFact();
+
+
+
