@@ -1,5 +1,5 @@
 var i = 0;
-var txt = "Click to see a person that doesn't exist."; 
+var txt = "Click button to see a person that doesn't exist"; 
 var speed = 250;
 
 function typeWriter() {
@@ -14,17 +14,36 @@ typeWriter();
 
 
 
+const newPerson = document.querySelector(".newFace");
+const newAdvice = document.querySelector(".newAdvice");
 const newFace = document.querySelector(".newFace");
+const typeText = document.querySelector(".typeText");
 
-newFace.addEventListener("click", function() {
-    newFace.style.backgroundImage = "url(https://narkis.ai/api/avatar?)";
-    newFace.textContent = "";
+var j = 0;
+var text = "Click person that doesn't exist to hear what formed them into being who they are"; 
+var speedj = 150;
+
+function typeWriterAgain() {
+  if (j < text.length) {
+    document.getElementById("typeWriterAgain").innerHTML += text.charAt(j);
+    j++;
+    setTimeout(typeWriterAgain, speedj);
+  }
+}
+
+newPerson.addEventListener("click", function() {
+    newAdvice.style.backgroundImage = "url(https://narkis.ai/api/avatar?)";
+    newAdvice.style.visibility = "visible";
+    newFace.style.display = "none";
+    typeText.style.display = "none";
+
+    typeWriterAgain();
 
 })
 
 
 
-const newQuote = document.querySelector(".newFace");
+const newQuote = document.querySelector(".newAdvice");
 let currentAdvice = "";
 
 const factUrl = "https://uselessfacts.jsph.pl/api/v2/facts/random";
@@ -32,7 +51,9 @@ const adviceUrl = "	https://api.adviceslip.com/advice";
 
 function setAdviceElement() {
     const adviceElem = document.querySelector(".currentAdvice");
-    adviceElem.textContent = '"' + currentFact + ' Hence: ' + currentAdvice + '"';
+    const quoteBubble = document.querySelector(".quoteBubble");
+    adviceElem.textContent = '"' + currentFact + ' And then I understood. ' + currentAdvice + '"';
+    quoteBubble.style.display = "flex";
 }
 
 async function getQuote() {
@@ -50,4 +71,11 @@ async function getQuote() {
     
 }
 
-newQuote.addEventListener("click", getQuote);
+const writerText = document.querySelector(".writerText");
+
+newQuote.addEventListener("click", function(){
+    newAdvice.style.display = "none";
+    writerText.style.display = "none";
+    getQuote();
+});
+
