@@ -1,5 +1,5 @@
 var i = 0;
-var txt = "Click button to see a person that does not exist."; 
+var txt = "Click the button to see a random person that does not exist."; 
 var speed = 250;
 
 function typeWriter() {
@@ -20,7 +20,7 @@ const newFace = document.querySelector(".newFace");
 const typeText = document.querySelector(".typeText");
 
 var j = 0;
-var text = "Click person that does not exist to hear their life altering wisdom."; 
+var text = "Click on the person that does not exist to hear their life altering wisdom."; 
 var speedj = 150;
 
 function typeWriterAgain() {

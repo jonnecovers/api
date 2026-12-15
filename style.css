@@ -70,14 +70,14 @@ header a{
 }
 
 #typeWriter {
-    font-size: var(--size-s);
+    font-size: var(--size-m);
     opacity: 1;
     animation: fade 30s forwards;
 }
 
-/* #typeWriterAgain {
-    animation: fade 60s forwards;
-} */
+#typeWriterAgain {
+    font-size: var(--size-m);
+}
 
 @keyframes fade {
     0% {opacity: 1;}
@@ -120,7 +120,7 @@ header a{
 
 .newAdvice {
     visibility: hidden;
-    background-image: url(https://narkis.ai/api/avatar?);
+    /* background-image: url(https://narkis.ai/api/avatar?) / "This is the alt text"; */
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
