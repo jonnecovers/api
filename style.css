@@ -99,7 +99,7 @@ header a{
     box-shadow: 0 5px 10px 5px var(--text);
     transition: all 500ms ease;
     margin: 100px;
-    animation: move 15s ease-out;
+    animation: move 20s ease-out;
 
 }
 
